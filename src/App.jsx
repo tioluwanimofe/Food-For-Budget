@@ -226,6 +226,11 @@ export default function App() {
           <p>{CHAIN_BY_ID[chain].priceNote}</p>
         )}
         <p>Not affiliated with {CHAINS.map((c) => c.name).join(', ')}. Not medical or nutrition advice.</p>
+        <a className="low-mark" href="https://tio-portfolio.netlify.app/">
+          <img src="/low-128.png" alt="" width="32" height="32" />
+          <span>A <b>L.O.W.</b> project · Light of the World</span>
+        </a>
+        <p>© 2026 Tio Adesanya</p>
       </footer>
     </div>
   );
