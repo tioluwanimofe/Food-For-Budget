@@ -7,7 +7,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icon.svg', 'apple-touch-icon.png'],
+      includeAssets: ['low-128.png', 'icon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Food for Budget',
         short_name: 'Food4Budget',
